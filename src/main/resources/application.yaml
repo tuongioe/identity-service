@@ -12,3 +12,7 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
+
+
+jwt:
+  signerKey: "e8b04c245c02a54f4515beff3d0ef82ec1428d97b3da41c094206792eff7b868"
